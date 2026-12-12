@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "0.2.29",
-  "apkUrl": "https://raw.githubusercontent.com/yourtrueservices/Tivarotv/6328a44ee2fa5cd2adb46c852aac28aa982b0261/releases/Tivaro-TV-0.2.29.apk",
-  "notes": "Automatic Subtitle Sync now uses the exact external subtitle selected by the viewer instead of guessing among tracks with the same language. Subtitle requests retain the active source headers, and sync timing includes reaction compensation while preserving the existing manual subtitle delay. Playback, navigation, Live TV, IPTV, recordings, catalogs, and user data remain unchanged."
+  "versionCode": 42,
+  "versionName": "0.2.30",
+  "apkUrl": "https://raw.githubusercontent.com/yourtrueservices/Tivarotv/e6b5ff233a09eb04e7a3a59157c61180239664bb/releases/Tivaro-TV-0.2.30.apk",
+  "notes": "Refreshes the Home and Live TV layouts and improves D-pad focus across Home, Search, Movies, Shows, and the player. Improves stream selection and playback readiness, subtitle timing, and IPTV channel search typing. Preserves existing accounts, recordings, and IPTV layout."
 }
