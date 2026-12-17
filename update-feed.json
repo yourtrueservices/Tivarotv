@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "0.2.31",
-  "apkUrl": "https://raw.githubusercontent.com/yourtrueservices/Tivarotv/ea8153f4820e318e14429d274038c04115d69060/releases/Tivaro-TV-0.2.31.apk",
-  "notes": "Restores the previous Home appearance and Recently played position while retaining navigation and performance changes. Fixes Live TV channel search focus and returning from the tab bar to the selected channel. Keeps movie and show source playback aligned with the saved source and prevents the compatibility player from blocking remote input during a stalled load."
+  "versionCode": 44,
+  "versionName": "0.2.32",
+  "apkUrl": "https://raw.githubusercontent.com/yourtrueservices/Tivarotv/fc019d8eba73d12154755d1a9d7e34a9f78346cc/releases/Tivaro-TV-0.2.32.apk",
+  "notes": "Improves movie and show playback recovery, source selection, episode navigation, search, subtitles, and watch history. Reduces 4K playback memory use on Fire TV."
 }
